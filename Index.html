@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Ujian Sekolah</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000; /* Latar belakang hitam agar video terlihat jelas */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Agar video memenuhi layar tanpa gepeng */
+        }
+        /* Opsional: Tambahkan overlay teks jika diinginkan */
+        .overlay {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            background: rgba(0,0,0,0.5);
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Video akan diputar otomatis (autoplay) dan tanpa suara (muted) karena kebijakan browser -->
+    <video autoplay muted loop playsinline>
+        <source src="video_tes.mp4" type="video/mp4">
+        Browser Anda tidak mendukung tag video.
+    </video>
+    
+    <div class="overlay">Hasil Ujian - Tes Undangan</div>
+</body>
+</html>
